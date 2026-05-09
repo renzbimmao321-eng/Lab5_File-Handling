@@ -1,0 +1,5 @@
+Welcome Renz Bimmao (ID: tupm-25-0799) to File Handling in Python!
+This is a new line.
+3: LINE 3
+2: LINE 2
+1: LINE 1
